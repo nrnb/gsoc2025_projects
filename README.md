@@ -18,5 +18,8 @@
 ### Milit Patel - The University of Texas, Austin, USA
 [LLM-Powered Interactive Chat Interface for CellMinerCDB with GraphRAG Integration](https://github.com/MilitPatel/cellminercdb_pandasai)
 
+### Harsh Sharma - Sinhgad College of Engineering, Mumbai, India
+[SBOL2 SBOL3 Convertor Utility](https://github.com/GeneCodeSavvy/Google-Summer-of-Code/blob/main/gsoc_report.org)
+
 ### Sai Wong - San Jose State University, San Jose, USA
 [SeqTrainer - creating datasets from SynBioHub to aid researchers in creating machine learning models](https://cywlol.github.io/posts)
